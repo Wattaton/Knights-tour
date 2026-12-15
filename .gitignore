@@ -1,0 +1,13 @@
+# Compiled output
+*.class
+out/
+bin/
+target/
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
