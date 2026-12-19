@@ -22,8 +22,14 @@ public class mainMethod{
         System.out.println("4 is the brute force tour ran 1000 times, might take a while");
         System.out.println("5 is the brute force tour ran until it covers the whole board");
         
-        int choice = input.nextInt();
-        
+        int choice = 0;
+        if (input.hasNextInt()) {
+            choice = input.nextInt();
+        } else {
+            System.out.println("invalid input, exiting program");
+            System.exit(0);
+        }
+
         switch(choice) {
             case 1:
             KnightsTour1 knight1 = new KnightsTour1();

@@ -181,8 +181,8 @@ public class KnightsTour3
         int score1 = 2000;  //accessibility[tempRow1][tempColumn1];
         int score2 = 2000; //accessibility[tempRow2][tempColumn2];
         // smallest accessibility score
-        int value_Test1 = 1997;
-        int value_Test2 = 1997;
+        int value_Test1;
+        int value_Test2;
         // index of the move with the lowest accessibility value
         //int min_index1 = 0;
         //int min_index2 = 0;
