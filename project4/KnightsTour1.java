@@ -17,7 +17,7 @@ class KnightsTour1
     private int currentColumn = (int) (Math.random() * 7);
     private int[][] chessGrid = new int[8][8];
     private final int[] horizontal = {2, 1, -1, -2, -2, -1, 1, 2};
-    private final int[] vertical =  {-1, -2, -2, -2, 1, 2, 2, 1 };
+    private final int[] vertical =  {-1, -2, -2, -1, 1, 2, 2, 1 };
     //default constructor
     
     
@@ -29,8 +29,8 @@ class KnightsTour1
         int moveNumber = 0;
         boolean canMove = false;
         // int checkCount = 0;
-        
-        for(int i = 0; i < 64; i++) {
+        chessGrid[currentRow][currentColumn] = 1;
+        for(int i = 1; i < 64; i++) {
             
             while(!canMove) {
                 // moveNumber = (int) (Math.random() * 7);

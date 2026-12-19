@@ -15,7 +15,7 @@ public class mainMethod{
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         
-        System.out.println("enter a number between 1 & 4 to choose which version of the tour you want to run:");
+        System.out.println("enter a number between 1 & 5 to choose which version of the tour you want to run:");
         System.out.println("1 is the first knight's tour");
         System.out.println("2 is the second knight's tour");
         System.out.println("3 is the third knight's tour");

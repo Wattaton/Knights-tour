@@ -19,7 +19,7 @@ public class KnightsTour3
     private int currentColumn = 0;
     private int[][] chessGrid = new int[8][8];
     private final int[] horizontal = {2, 1, -1, -2, -2, -1, 1, 2};
-    private final int[] vertical =  {-1, -2, -2, -2, 1, 2, 2, 1 };
+    private final int[] vertical =  {-1, -2, -2, -1, 1, 2, 2, 1 };
     private final int[][] accessibility = {{2,3,4,4,4,4,3,2}, 
                                            {3,4,6,6,6,6,4,3},
                                            {4,6,8,8,8,8,6,4},
@@ -45,10 +45,8 @@ public class KnightsTour3
         
         //checks which moves are possible
         boolean[] canMove = new boolean[8];
-        
-        // int checkCount = 0;
-        
-        for(int i = 0; i < 64; i++) {
+        chessGrid[currentRow][currentColumn] = 1;
+        for(int i = 1; i < 64; i++) {
             
             
             canMove = checkPossibleMoves(canMove);
@@ -180,8 +178,35 @@ public class KnightsTour3
         int tempRow2 = currentRow + vertical[index2];
         int tempColumn2 = currentColumn + horizontal[index2];
         
-        int score1 = accessibility[tempRow1][tempColumn1];
-        int score2 = accessibility[tempRow2][tempColumn2];
+        int score1 = 2000;  //accessibility[tempRow1][tempColumn1];
+        int score2 = 2000; //accessibility[tempRow2][tempColumn2];
+        // smallest accessibility score
+        int value_Test1 = 1997;
+        int value_Test2 = 1997;
+        // index of the move with the lowest accessibility value
+        //int min_index1 = 0;
+        //int min_index2 = 0;
+
+
+        for( int m = 0; m < 8; m++) {
+            if (checkMove(m, tempRow1, tempColumn1)){
+                 
+                value_Test1 = accessibility[tempRow1 + vertical[m]][tempColumn1 + horizontal[m]];
+                if (score1 > value_Test1){
+                    score1 = value_Test1;
+                    min_index1 = m;
+                }
+            }
+            if (checkMove(m, tempRow2, tempColumn2)){
+                 
+                value_Test2 = accessibility[tempRow2 + vertical[m]][tempColumn2 + horizontal[m]];
+                if (score1 > value_Test2){
+                    score1 = value_Test2;
+                    min_index2 = m;
+                }
+            }
+        }
+        
         
         if(score1 < score2) {
             return 0;

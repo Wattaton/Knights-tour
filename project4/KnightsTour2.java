@@ -19,7 +19,7 @@ public class KnightsTour2
     private int currentColumn = 0;
     private int[][] chessGrid = new int[8][8];
     private final int[] horizontal = {2, 1, -1, -2, -2, -1, 1, 2};
-    private final int[] vertical =  {-1, -2, -2, -2, 1, 2, 2, 1 };
+    private final int[] vertical =  {-1, -2, -2, -1, 1, 2, 2, 1 };
     private final int[][] accessibility = {{2,3,4,4,4,4,3,2}, 
                                            {3,4,6,6,6,6,4,3},
                                            {4,6,8,8,8,8,6,4},
@@ -45,10 +45,8 @@ public class KnightsTour2
         
         //checks which moves are possible
         boolean[] canMove = new boolean[8];
-        
-        // int checkCount = 0;
-        
-        for(int i = 0; i < 64; i++) {
+        chessGrid[currentRow][currentColumn] = 1;
+        for(int i = 1; i < 64; i++) {
             
             while(moveNumber <= 7) {
                 // will go through each move and see which are possible

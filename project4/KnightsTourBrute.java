@@ -16,7 +16,7 @@ public class KnightsTourBrute
     private int currentColumn = 0;
     private int[][] chessGrid = new int[8][8];
     private final int[] horizontal = {2, 1, -1, -2, -2, -1, 1, 2};
-    private final int[] vertical =  {-1, -2, -2, -2, 1, 2, 2, 1 };
+    private final int[] vertical =  {-1, -2, -2, -1, 1, 2, 2, 1 };
     
     
     KnightsTourBrute(int startX, int startY){
@@ -27,8 +27,11 @@ public class KnightsTourBrute
     
     int getCount() {
         // will be returned
-        currentRow = (int) (Math.random() * 7);
-        currentColumn = (int) (Math.random() * 7);
+
+        // random start
+        //currentRow = (int) (Math.random() * 7);
+        //currentColumn = (int) (Math.random() * 7);
+        
         int moveCount = 0;
         // the move, ranging from 0-7, that the knight will perform
         int randMoveChoice;
@@ -38,14 +41,13 @@ public class KnightsTourBrute
         //checks which moves are possible
         boolean[] canMove = new boolean[8];
         
-        // int checkCount = 0;
-        
-        for(int i = 0; i < 65; i++) {
+        chessGrid[currentRow][currentColumn] = 1;
+        for(int i = 1; i < 64; i++) {
             
             
             canMove = checkPossibleMoves(canMove);
             for(int j = 0; j < 16; j++) {
-                randMoveChoice = (int) (Math.random() * 7);
+                randMoveChoice = (int) (Math.random() * 8);
                 
                 if(canMove[randMoveChoice]) {
                     currentRow += vertical[randMoveChoice];
