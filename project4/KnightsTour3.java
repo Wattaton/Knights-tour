@@ -194,7 +194,7 @@ public class KnightsTour3
                 value_Test1 = accessibility[tempRow1 + vertical[m]][tempColumn1 + horizontal[m]];
                 if (score1 > value_Test1){
                     score1 = value_Test1;
-                    min_index1 = m;
+                    //min_index1 = m;
                 }
             }
             if (checkMove(m, tempRow2, tempColumn2)){
@@ -202,7 +202,7 @@ public class KnightsTour3
                 value_Test2 = accessibility[tempRow2 + vertical[m]][tempColumn2 + horizontal[m]];
                 if (score1 > value_Test2){
                     score1 = value_Test2;
-                    min_index2 = m;
+                    //min_index2 = m;
                 }
             }
         }
