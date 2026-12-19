@@ -24,7 +24,7 @@ class KnightsTour1
     //will return the number of moves the knights makes in a simulation
     int getCount() {
         // will be returned
-        int moveCount = 0;
+        int moveCount = 1;
         // the 
         int moveNumber = 0;
         boolean canMove = false;

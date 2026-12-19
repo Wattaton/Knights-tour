@@ -37,7 +37,7 @@ public class KnightsTour2
     //will return the number of moves the knights makes in a simulation
     int getCount() {
         // will be returned
-        int moveCount = 0;
+        int moveCount = 1;
         // the move, ranging from 0-7, that the knight will perform
         int moveNumber = 0;
         //each time this function is called, a different starting point is used.

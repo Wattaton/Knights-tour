@@ -37,7 +37,7 @@ public class KnightsTour3
     //will return the number of moves the knights makes in a simulation
     int getCount() {
         // will be returned
-        int moveCount = 0;
+        int moveCount = 1;
         // the move, ranging from 0-7, that the knight will perform
 
         //each time this function is called, a different starting point is used.
@@ -200,8 +200,8 @@ public class KnightsTour3
             if (checkMove(m, tempRow2, tempColumn2)){
                  
                 value_Test2 = accessibility[tempRow2 + vertical[m]][tempColumn2 + horizontal[m]];
-                if (score1 > value_Test2){
-                    score1 = value_Test2;
+                if (score2 > value_Test2){
+                    score2 = value_Test2;
                     //min_index2 = m;
                 }
             }

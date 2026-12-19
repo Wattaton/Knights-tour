@@ -31,8 +31,8 @@ public class KnightsTourBrute
         // random start
         //currentRow = (int) (Math.random() * 7);
         //currentColumn = (int) (Math.random() * 7);
-        
-        int moveCount = 0;
+
+        int moveCount = 1;
         // the move, ranging from 0-7, that the knight will perform
         int randMoveChoice;
         //each time this function is called, a different starting point is used.
@@ -53,8 +53,9 @@ public class KnightsTourBrute
                     currentRow += vertical[randMoveChoice];
                     currentColumn += horizontal[randMoveChoice];
                     // new space is marked
-                    chessGrid[currentRow][currentColumn] = moveCount + 1;
                     moveCount++;
+                    chessGrid[currentRow][currentColumn] = moveCount;
+                    
                     // System.out.println("made move #" + moveCount);
                     //breaks out of the loop as the list of possible moves is no longer accurate.
                     break;
